@@ -9,6 +9,8 @@ Our desktop GUI has an `EV_TEXT_FIELD` and we want to hook it up to a correspond
     1. When V content changes
     1. Alternatively — when “Save” mechanism is triggered
 
+> **Note.** _“Save” mechanism._ Layers of persistence may be implemented in various ways. Some workflows will want Models to only receive their View content updates en masse based on some “Save” trigger. Otherwise, other workflows will want Models to be updated with View content as the user makes changes (i.e. key presses or mouse movements or clicks).
+
 ### Conversion of DATE (Model) ↔ EV_TEXT_FIELD (View)
 
 Various forms of Base Data Types may require conversion from the Model data type to a reasonable data type for presentation. This will be especially true for transmission of data to web-based front ends, where data must be converted to appropriate text representations and back again.
